@@ -1,6 +1,7 @@
 # פרויקט לימודי: חדשות ובלוגים
 
 אפליקציית React בצד הלקוח המציגה חדשות בעברית, מזג אוויר, לוח שנה עם חגים ופוסטים שהמשתמש יוצר.
+<img width="1810" height="833" alt="image" src="https://github.com/user-attachments/assets/e40c8b46-e5f3-4281-bb00-4b5679dd1675" />
 
 ---
 
